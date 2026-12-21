@@ -1,0 +1,27 @@
+---
+title: "Replay du DevFest Dijon 2026"
+date: 2026-12-21T18:49:12+01:00
+slug: "replay-devfest-dijon-2026"
+categories: ["news"]
+auteur: "Guillaume Poittevin"
+image: "replay-devfest-dijon-2026.webp"
+summary: "C'est Noël avant l'heure : les 26 conférences du DevFest Dijon 2026, de la keynote d'ouverture de Houleymatou Baldé aux talks des quatre salles, sont en ligne en replay."
+---
+
+C'est Noël avant l'heure : *tous les replays du DevFest Dijon 2026 sont en ligne* !
+
+== 26 conférences à revoir
+
+Il y a de quoi faire : 26 conférences, de la keynote d'ouverture de Houleymatou Baldé aux talks des quatre salles.
+
+Au menu : IA, sécurité, PostgreSQL, Rust, Git, écoconception, observabilité, éthique, inclusion, legacy… De quoi occuper les longues soirées d'hiver au coin du feu.
+
+link:https://www.youtube.com/playlist?list=PLFHwZjQFYgPE[Regarder la playlist complète sur YouTube,role=video]
+
+== Merci !
+
+Merci encore aux speakers, aux bénévoles, aux partenaires et à vous toutes et tous qui étiez là. Vous avez fait de cette journée un vrai moment de partage.
+
+Toute l'équipe du Developers Group Dijon vous souhaite de très belles fêtes de fin d'année.
+
+*Rendez-vous en 2027 !*
